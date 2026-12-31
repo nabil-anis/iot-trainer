@@ -1,0 +1,15 @@
+{
+  "name": "IoT exam trainer",
+  "short_name": "IoT Trainer",
+  "description": "ESP32 lessons, MCQs, scenarios and code writing. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#eef2f6",
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
